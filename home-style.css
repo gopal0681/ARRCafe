@@ -1,0 +1,51 @@
+.Navi{
+	background-color:#3b0d0d;
+	
+}
+body{
+	background-color:#b09a6f;
+	color:black;
+}
+#Final_Details{
+	background-color:#3b0d0d;
+	color:white;
+	padding-bottom:20px;
+}
+#home{
+	padding:10px;
+}
+#about{
+	padding:10px;
+}
+#franchise{
+	padding:10px;
+}
+#Contact{
+	padding:10px;
+}
+#abtus{
+	margin-top:20px;
+}
+#qcklink{
+	margin-top:20px;
+}
+#cntctus{
+	margin-top:20px;
+}
+.irani
+{
+	border-radius:10px;
+	height:300px;
+}
+.img1
+{
+	border-radius:10px;
+}
+.img2
+{
+	border-radius:10px;
+}
+.img3
+{
+	border-radius:10px;
+}

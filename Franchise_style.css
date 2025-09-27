@@ -1,0 +1,58 @@
+#navigator{
+	background-color:#3b0d0d;
+}
+body{
+	background-color:#edc0c4;
+	color:black;
+}
+.franchise{
+	text-align:center;
+	padding:50px;
+	background-color:#3b0d0d;
+	color:white;
+}
+.listout{
+	font-size:25px;
+	line-height:1.4em;
+}
+.franchise-step{
+	font-size:25px;
+	line-height:1.4em;
+}
+#Final_Details{
+	background-color:#3b0d0d;
+	color:white;
+	padding-bottom:20px;
+}
+.img{
+	height:550px;
+	width:500px;
+}
+form{
+	border-style:solid;
+	border-color:white;
+	padding:15px 15px 30px 15px;
+	background-color:white;
+	border-radius:10px;
+}
+#home{
+	padding:10px;
+}
+#about{
+	padding:10px;
+}
+#franchise{
+	padding:10px;
+}
+#Contact{
+	padding:10px;
+}
+#abtus{
+	margin-top:20px;
+}
+#qcklink{
+	margin-top:20px;
+}
+#cntctus{
+	margin-top:20px;
+}
